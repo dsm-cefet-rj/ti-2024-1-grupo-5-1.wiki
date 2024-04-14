@@ -1,8 +1,8 @@
 # Estrutura Analítica do Projeto
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-5-1/assets/132716674/dac3526d-8241-4dc9-9c75-cb1f1cf73ffd)
 # Cronograma (Sem o Diagrama de Gantt)
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-5-1/assets/132716674/89cc5c1a-e18e-46cf-b5ee-bfb0c3f07c5e)
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-5-1/assets/132716674/b454c5b7-e11a-4da9-8cfc-be43ea468f35)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-5-1/assets/132716674/d202417e-261e-4e2c-9e07-119aead36432)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-5-1/assets/132716674/65cb5b3e-8811-4974-ab96-7a9ad0c403a1)
 # Cronograma (Com o Diagrama de Gannt)
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-5-1/assets/132716674/2624f635-7b9d-4213-bd5c-d1c5ab87a9fa)
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-5-1/assets/132716674/e6761c02-6905-484a-acfb-8db6cf9e66f3)
