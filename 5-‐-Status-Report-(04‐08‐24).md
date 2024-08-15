@@ -1,3 +1,3 @@
 # Status Report
-![image](https://github.com/user-attachments/assets/4b12503c-053b-44bd-bdc1-6dc2cd7fd1be)
+![image](https://github.com/user-attachments/assets/76495386-ad2c-4420-9158-d0369dce2d54)
 
