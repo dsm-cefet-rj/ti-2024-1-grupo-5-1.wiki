@@ -5,8 +5,8 @@
 
 #  Bugs
 
-![image](https://github.com/user-attachments/assets/a128c848-2e30-414a-879b-bd243930d0e5)
+![image](https://github.com/user-attachments/assets/4a426f66-deab-4c3a-9035-dc17fd27c7b1)
 
-![image](https://github.com/user-attachments/assets/b7061a99-c6ba-4ed0-b8d5-19ddbd268be3)
+![image](https://github.com/user-attachments/assets/a1deccd4-df85-43de-b58b-8a1a7e0cf3db)
 
-![image](https://github.com/user-attachments/assets/3bb8ec59-701a-4233-bf7c-7e38b5abae6e)
+![image](https://github.com/user-attachments/assets/54e69314-88d1-459d-8ef4-bf6236eeb6cd)
