@@ -1,8 +1,6 @@
+![image](https://github.com/user-attachments/assets/2390abe1-d7fa-4a89-bd5c-b914fbeb655f)
 
-![image](https://github.com/user-attachments/assets/862d56ce-8b63-4b96-ac60-d97137e33c32)
-
-
-![image](https://github.com/user-attachments/assets/78d07dc8-6456-4413-be67-9bb9b65d7144)
+![image](https://github.com/user-attachments/assets/ff4993fb-8308-41b4-8981-c28bb7b5f5a7)
 
 Bugs:
 
