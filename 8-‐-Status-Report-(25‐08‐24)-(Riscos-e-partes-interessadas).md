@@ -23,3 +23,5 @@
 # Análise das Partes Interessadas:
 ![image](https://github.com/user-attachments/assets/43ecf4a7-338a-4e7d-b93d-e3261236a6b9)
 * O desenvolvedor Bruno Dutra fez sua última contribuição no projeto há 4 meses atrás.
+***
+Link da planilha: https://1drv.ms/x/s!AhuljFP9nPJXiYZM3-djszPRYPcKMw?e=m0Q1O4
