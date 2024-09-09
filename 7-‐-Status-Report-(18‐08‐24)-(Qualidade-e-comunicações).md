@@ -10,3 +10,5 @@
 ![image](https://github.com/user-attachments/assets/a1deccd4-df85-43de-b58b-8a1a7e0cf3db)
 3. Caso acesse a rota de produtos sem estar logado, onde era pra ser exibido um cardápio é apresentado um espaço vazio:
 ![image](https://github.com/user-attachments/assets/54e69314-88d1-459d-8ef4-bf6236eeb6cd)
+***
+Link da planilha: https://1drv.ms/x/s!AhuljFP9nPJXiYZM3-djszPRYPcKMw?e=m0Q1O4
